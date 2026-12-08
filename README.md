@@ -11,11 +11,15 @@ A dark, vibrant space colour scheme for [GNU Emacs](https://www.gnu.org/software
 
 ## Install
 
-### Local checkout (`use-package`)
+### Manual (`git clone`)
+
+```sh
+git clone https://github.com/nebruma/emacs ~/.local/share/nebruma/emacs
+```
 
 ```elisp
-(add-to-list 'load-path "~/git/nebruma/emacs")
-(add-to-list 'custom-theme-load-path "~/git/nebruma/emacs")
+(add-to-list 'load-path "~/.local/share/nebruma/emacs")
+(add-to-list 'custom-theme-load-path "~/.local/share/nebruma/emacs")
 
 (load-theme 'nebruma-dark :no-confirm)
 ;; or: (load-theme 'nebruma-light :no-confirm)
