@@ -87,7 +87,7 @@ function buildCoreThemeFile() {
 
   return `;;; nebruma-theme.el --- Nebruma colour scheme for Emacs -*- lexical-binding: t; -*-
 
-;; Copyright (C) ${theme.author}
+;; Copyright (C) 2026 Nebruma contributors
 ;; Author: ${theme.author}
 ;; Version: ${version}
 ;; Package-Requires: ((emacs "27.1"))
@@ -521,7 +521,7 @@ function buildFlavorThemeFile(f) {
 
   return `;;; ${themeSym}-theme.el --- ${desc} -*- lexical-binding: t; -*-
 
-;; Copyright (C) ${theme.author}
+;; Copyright (C) 2026 Nebruma contributors
 ;; Author: ${theme.author}
 ;; Version: ${version}
 ;; URL: https://github.com/${theme.org}/emacs

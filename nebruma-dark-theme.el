@@ -1,6 +1,6 @@
 ;;; nebruma-dark-theme.el --- Nebruma Dark — a dark, vibrant space colour scheme. -*- lexical-binding: t; -*-
 
-;; Copyright (C) Denis Ciccale
+;; Copyright (C) 2026 Nebruma contributors
 ;; Author: Denis Ciccale
 ;; Version: 0.1.0
 ;; URL: https://github.com/nebruma/emacs

@@ -1,6 +1,6 @@
 ;;; nebruma-theme.el --- Nebruma colour scheme for Emacs -*- lexical-binding: t; -*-
 
-;; Copyright (C) Denis Ciccale
+;; Copyright (C) 2026 Nebruma contributors
 ;; Author: Denis Ciccale
 ;; Version: 0.1.0
 ;; Package-Requires: ((emacs "27.1"))
